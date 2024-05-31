@@ -18,8 +18,10 @@ to be installed via Homebrew or MacPorts.
 -   Switch to a directory you want to use for building re3, and run `$ git clone --recursive https://github.com/GTAmodding/re3.git` to clone the project to your PC.
     
 -   Enter the newly created `re3` directory.
+
+-   You can install premake5 via hombrew witch is a better solution in my opinion `brew install premake`
     
--   Move premake5 binary to here, and run it with `--with-librw gmake2` arguments.
+-   cd to your gta directory then run `premake5 --os=macosx gmake2`
     
 -   Enter the `build` directory and run `$ make help` to see a help message with supported build configurations and architectures. As of now, refer to one of the available configurations:
     
@@ -27,7 +29,7 @@ to be installed via Homebrew or MacPorts.
     -   `release_macosx-arm64-librw_gl3_glfw-oal`
     -   `debug_macosx-amd64-librw_gl3_glfw-oal` (for Intel CPU)
     -   `release_macosx-amd64-librw_gl3_glfw-oal`
--   Compile librw and re3 by running `$ make config=(your configuration goes here)`. If you want you can change compiler with setting `CC` and `CXX`.
+-   Compile librw and re3 by running `$ make config=your_configuration_goes_here`. If you want you can change compiler with setting `CC` and `CXX`. Example for an intel macos in debug: `make config=debug_macosx-amd64-librw_gl3_glfw-oal`
     
 -   In case you didn't copy some of the required gamefiles, copy all content from `re3/gamefiles/` to the game directory you just copied from Steam files.  
     **Beware:** You should select "Replace" if MacOS asks you what it should do with existing files.

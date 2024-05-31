@@ -64,4 +64,4 @@ You can expect poor performance on intermediate resolutions, since there is some
 
 Remember that re3 is an actively developed project which doesn't have a final version, so in case you'd like to get the game updated you have to reproduce the steps above.
 
-Wiki updated the 05/31/2024 by [@joyel24](https://github.com/joyel24)
+Wiki fixed and updated the 05/31/2024 by [@joyel24](https://github.com/joyel24)

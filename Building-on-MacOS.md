@@ -46,7 +46,7 @@ to be installed via Homebrew or MacPorts.
 > sudo xattr -r -d com.apple.quarantine re3
 
 -   Play the game by running `$ ./re3`
-<br>I also created a custom .app to open it like any other macos app instead of using terminal, open issue and ping me inside the issue (@joyel24) if you really want too know how I did but basically create a .app directory like :
+<br>I also created a custom .app to open it like any other macos app instead of using terminal, open issue and ping me inside the issue ([@joyel24](https://github.com/joyel24)) if you really want too know how I did but basically create a .app directory like :
 ```
 /Applications/GTA-VC.app
 └── Contents

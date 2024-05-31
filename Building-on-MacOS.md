@@ -11,8 +11,9 @@ to be installed via Homebrew or MacPorts.
 
 ## Steps
 
--   Copy all the game contents to another directory. GTA Mac versions are packaged inside some kind of Wine wrapper, make sure you only copy the game directory's itself which should be something like "~/Library/Application Support/Steam/steamapps/common/grand theft auto iii/Grand Theft Auto III.app/Contents/Resources/transgaming/c_drive/Program Files/Rockstar Games/Grand Theft Auto III".
-    
+-   Copy all the game contents to another directory. GTA Mac versions are packaged inside some kind of Wine wrapper, make sure you only copy the game directory's itself which should be something like "~/Library/Application Support/Steam/steamapps/common/grand theft auto iii/Grand Theft Auto III.app/Contents/Resources/transgaming/c_drive/Program Files/Rockstar Games/Grand Theft Auto III". 
+<br><br>In my case I preferred to install gta on a running windows (can be a VM) then copy program files to the mac. 
+
 -   Switch to another directory which you will use for building premake5, and build your own premake5 from source (Not explained in this tutorial).
     
 -   Switch to a directory you want to use for building re3, and run `$ git clone --recursive https://github.com/GTAmodding/re3.git` to clone the project to your PC.
@@ -45,6 +46,19 @@ to be installed via Homebrew or MacPorts.
 > sudo xattr -r -d com.apple.quarantine re3
 
 -   Play the game by running `$ ./re3`
+<br>I also created a custom .app to open it like any other macos app instead of using terminal, open issue if you really want too know how I did but basically create a .app directory like :
+```
+/Applications/GTA-VC.app
+└── Contents
+    └── MacOS
+        └── GTA-VC
+```    
+The content of `GTA-VC` must be like:
+```
+#!/bin/bash
+cd /Your_GTA_PATH
+./reVC
+```
 
 You can expect poor performance on intermediate resolutions, since there is some unknown scaling going on under the hood.
 

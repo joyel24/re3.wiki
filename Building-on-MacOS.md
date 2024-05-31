@@ -12,7 +12,7 @@ to be installed via Homebrew or MacPorts.
 ## Steps
 
 -   Copy all the game contents to another directory. GTA Mac versions are packaged inside some kind of Wine wrapper, make sure you only copy the game directory's itself which should be something like "~/Library/Application Support/Steam/steamapps/common/grand theft auto iii/Grand Theft Auto III.app/Contents/Resources/transgaming/c_drive/Program Files/Rockstar Games/Grand Theft Auto III". 
-<br><br>In my case I preferred to install gta on a running windows (can be a VM) then copy program files to the mac. 
+<br><br>In my case I preferred to install gta on a running windows (can be a VM) then copy program files to the mac. If you already own a PC version, you don't need to buy a new one for your mac and they are now unavailable on steam sinse the definitive edition...
 
 -   Switch to another directory which you will use for building premake5, and build your own premake5 from source (Not explained in this tutorial).
     
